@@ -1,31 +1,57 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# 知周 ZhiZhou 7×24 零成本外网拨测配置（Upptime）
+# 启用方式（1 分钟，0 服务器费用）：
+# 1. 在 GitHub 打开 https://github.com/upptime/upptime 点 "Use this template" 建私有或公开仓（如 zhizhou-status）
+# 2. 用本文件覆盖仓库根目录的 .upptimerc.yml（把 owner / repo 改成你的 GitHub 用户名与仓库名）
+# 3. 启用 GitHub Actions；可选在仓库 Secrets 配 NTFY_TOPIC 或直接开 GitHub Issue 邮件通知，每 5 分钟自动外网拨测
+
+owner: goodlettdummett-alt
+repo: zhizhou-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: 知周首页 (简体)
+    url: https://zhizhou.app/
+    expectedStatusCodes: [200]
+    maxResponseTime: 5000
+  - name: 知周首頁 (繁體)
+    url: https://zhizhou.app/zh-tw
+    expectedStatusCodes: [200]
+    maxResponseTime: 5000
+  - name: 八字排盘核心工具
+    url: https://zhizhou.app/bazi-paipan
+    expectedStatusCodes: [200]
+    maxResponseTime: 5000
+  - name: 繁體八字排盤
+    url: https://zhizhou.app/zh-tw/bazi-paipan
+    expectedStatusCodes: [200]
+    maxResponseTime: 5000
+  - name: 易经六爻变化实验室
+    url: https://zhizhou.app/tools/yijing-lab
+    expectedStatusCodes: [200]
+    maxResponseTime: 5000
+  - name: 价格与购买页
+    url: https://zhizhou.app/pricing
+    expectedStatusCodes: [200]
+    maxResponseTime: 5000
+  - name: 排盘引擎 (Railway)
+    url: https://paipan-service-production.up.railway.app/healthz
+    expectedStatusCodes: [200]
+    maxResponseTime: 6000
+  - name: 报告生成 Worker (Railway)
+    url: https://report-worker-production-5a9f.up.railway.app/healthz
+    expectedStatusCodes: [200]
+    maxResponseTime: 6000
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: ""
+  name: 知周 ZhiZhou 服务状态
+  introTitle: "**知周 ZhiZhou** 外网可用性自动监控"
+  introMessage: 每 5 分钟由 GitHub Actions 从外网独立拨测核心页面与报告服务。
   navbar:
-    - title: Status
+    - title: 状态总览
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: 官网
+      href: https://zhizhou.app
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+i18n:
+  activeIncidents: 进行中的异常
+  allSystemsOperational: 全部服务正常
