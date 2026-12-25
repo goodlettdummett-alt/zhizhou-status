@@ -1,7 +1,7 @@
 url: https://report-worker-production-5a9f.up.railway.app/healthz
 status: up
 code: 200
-responseTime: 196
-lastUpdated: 2026-12-24T02:59:00.073Z
+responseTime: 186
+lastUpdated: 2026-12-25T02:51:46.564Z
 startTime: 2026-12-22T14:14:46.513Z
 generator: Upptime <https://github.com/upptime/upptime>
