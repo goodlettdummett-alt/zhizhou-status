@@ -1,7 +1,7 @@
 url: https://paipan-service-production.up.railway.app/healthz
 status: up
 code: 200
-responseTime: 76
-lastUpdated: 2026-12-30T03:11:47.343Z
+responseTime: 200
+lastUpdated: 2026-12-31T03:17:56.123Z
 startTime: 2026-12-22T14:14:46.069Z
 generator: Upptime <https://github.com/upptime/upptime>
